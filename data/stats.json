@@ -3,10 +3,10 @@
   "login": "Tielson",
   "updatedAt": "2026-12-17",
   "since": "2022-02-03",
-  "includesPrivate": true,
+  "includesPrivate": false,
   "totals": {
-    "contributions": 1823,
-    "commits": 419,
+    "contributions": 1824,
+    "commits": 420,
     "pullRequests": 11,
     "issues": 6,
     "longestStreak": 13
@@ -17,42 +17,42 @@
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "pct": 87.6557254786239
-      },
-      {
-        "name": "Ruby",
-        "color": "#701516",
-        "pct": 3.9454931707977328
+        "pct": 57.0196390318677
       },
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "pct": 3.7483457007370684
-      },
-      {
-        "name": "Vue",
-        "color": "#41b883",
-        "pct": 3.067387905696788
+        "pct": 24.566973108126334
       },
       {
         "name": "HTML",
         "color": "#e34c26",
-        "pct": 0.45442512492139453
+        "pct": 5.927856811563904
       },
       {
         "name": "CSS",
         "color": "#663399",
-        "pct": 0.3086391595854093
+        "pct": 3.7829615234622707
+      },
+      {
+        "name": "Astro",
+        "color": "#ff5a03",
+        "pct": 3.5440753412516157
+      },
+      {
+        "name": "PHP",
+        "color": "#4F5D95",
+        "pct": 1.9149636827945298
       },
       {
         "name": "Outras",
         "color": "#4A5675",
-        "pct": 0.8199834596377082
+        "pct": 3.2435305009336517
       }
     ]
   },
   "calendar": {
-    "total": 1200,
+    "total": 1201,
     "weeks": [
       [
         {
@@ -1862,13 +1862,13 @@
         {
           "date": "2026-09-27",
           "weekday": 0,
-          "count": 11,
+          "count": 10,
           "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-09-28",
           "weekday": 1,
-          "count": 18,
+          "count": 19,
           "level": "SECOND_QUARTILE"
         },
         {
@@ -2370,8 +2370,8 @@
         {
           "date": "2026-12-17",
           "weekday": 4,
-          "count": 0,
-          "level": "NONE"
+          "count": 1,
+          "level": "FIRST_QUARTILE"
         }
       ]
     ]
