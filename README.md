@@ -20,11 +20,11 @@
 </div>
 
 <div align="center">
-<p><picture><source media="(max-width: 600px)" srcset="assets/secoes/02-entregas-na-copastur-mobile.svg"><img src="assets/secoes/02-entregas-na-copastur.svg" width="800" alt="02 · Entregas na Copastur — tielson@github:~$ cat entregas.log"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/secoes/02-foco-mobile.svg"><img src="assets/secoes/02-foco.svg" width="800" alt="02 · Foco — tielson@github:~$ cat foco.md"></picture></p>
 <p>
-<img src="assets/entregas/1-507-cenarios-automatizados.svg" alt="1.507 cenários automatizados. Criei testes para reservas, vouchers e processos de gestão hoteleira. A suíte roda no pipeline e verifica situações como uma alteração de data ou uma tentativa de salvar duas vezes.">
-<img src="assets/entregas/137-testes-em-quatro-telas.svg" alt="137 testes em quatro telas. No portal de rastreamento, simulei respostas da API para testar filtros, paginação e falhas de consulta. A suíte atingiu cerca de 99% de cobertura de linhas.">
-<img src="assets/entregas/migracao-de-fluxos-de-emissao.svg" alt="Migração de fluxos de emissão. Migrei para a nova versão da plataforma etapas que permitem ao consultor localizar uma oportunidade de economia, assumir o atendimento e acompanhar o histórico da solicitação.">
+<img src="assets/foco/front-end.svg" alt="Front-end: Interfaces e produto. Desenvolvimento de interfaces com React e TypeScript, experiência do usuário e regras de negócio.">
+<img src="assets/foco/back-end.svg" alt="Back-end: APIs e mensageria. Desenvolvimento de APIs, processamento assíncrono, filas e comunicação em tempo real.">
+<img src="assets/foco/ia-em-estudo.svg" alt="IA em estudo: Agentes e contexto. Estudos de MCP, LangChain e LangGraph para construção de agentes inteligentes e sistemas de conhecimento.">
 </p>
 </div>
 

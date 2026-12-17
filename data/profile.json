@@ -26,18 +26,24 @@
     "Formação": "Ciência da Computação · UNIFACS",
     "Fora do código": "Jiu-jítsu, CrossFit e musculação"
   },
-  "destaques": [
+  "foco": [
     {
-      "titulo": "1.507 cenários automatizados",
-      "texto": "Criei testes para reservas, vouchers e processos de gestão hoteleira. A suíte roda no pipeline e verifica situações como uma alteração de data ou uma tentativa de salvar duas vezes."
+      "area": "Front-end",
+      "titulo": "Interfaces e produto",
+      "texto": "Desenvolvimento de interfaces com React e TypeScript, experiência do usuário e regras de negócio.",
+      "estudo": false
     },
     {
-      "titulo": "137 testes em quatro telas",
-      "texto": "No portal de rastreamento, simulei respostas da API para testar filtros, paginação e falhas de consulta. A suíte atingiu cerca de 99% de cobertura de linhas."
+      "area": "Back-end",
+      "titulo": "APIs e mensageria",
+      "texto": "Desenvolvimento de APIs, processamento assíncrono, filas e comunicação em tempo real.",
+      "estudo": false
     },
     {
-      "titulo": "Migração de fluxos de emissão",
-      "texto": "Migrei para a nova versão da plataforma etapas que permitem ao consultor localizar uma oportunidade de economia, assumir o atendimento e acompanhar o histórico da solicitação."
+      "area": "IA em estudo",
+      "titulo": "Agentes e contexto",
+      "texto": "Estudos de MCP, LangChain e LangGraph para construção de agentes inteligentes e sistemas de conhecimento.",
+      "estudo": true
     }
   ],
   "projetos": [
@@ -181,8 +187,8 @@
       "whoami"
     ],
     [
-      "Entregas na Copastur",
-      "cat entregas.log"
+      "Foco",
+      "cat foco.md"
     ],
     [
       "Projetos em destaque",

@@ -60,8 +60,8 @@ both('contato', (m) => R.contact(profile, stats, m));
 const sections = profile.secoes.map(([label, cmd], i) => ({ n: i + 1, label, cmd, base: `secoes/${String(i + 1).padStart(2, '0')}-${slug(label)}` }));
 sections.forEach((s) => both(s.base, (m) => R.sectionBar(s.n, s.cmd, s.label, login.toLowerCase(), m)));
 
-const entregas = R.deliveryCards(profile.destaques);
-entregas.forEach((c) => put(`entregas/${c.file}.svg`, c.svg));
+const foco = R.focusCards(profile.foco);
+foco.forEach((c) => put(`foco/${c.file}.svg`, c.svg));
 const projetos = R.projectCards(profile.projetos, profile.em_construcao);
 projetos.forEach((c) => put(`projetos/${c.file}.svg`, c.svg));
 const estudos = R.studyCards(profile.estudos);
@@ -139,7 +139,7 @@ ${sec(0)}
 <div align="center">
 ${sec(1)}
 <p>
-${entregas.map((c) => img(`entregas/${c.file}.svg`, c.alt)).join('\n')}
+${foco.map((c) => img(`foco/${c.file}.svg`, c.alt)).join("\n")}
 </p>
 </div>
 

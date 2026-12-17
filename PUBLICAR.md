@@ -55,7 +55,7 @@ $env:GITHUB_TOKEN = gh auth token; node scripts/build.mjs --stats
 
 ## Decisões de projeto
 
-- **Celular**: cada peça larga tem uma versão `-mobile.svg`, trocada por `<picture media="(max-width: 600px)">`. Cards de projeto, entregas e estudos têm largura fixa e quebram linha sozinhos.
+- **Celular**: cada peça larga tem uma versão `-mobile.svg`, trocada por `<picture media="(max-width: 600px)">`. Cards de foco, projetos e estudos têm largura fixa e quebram linha sozinhos.
 - **Sem JavaScript nem CSS externo**: as animações (digitação, cursor, linhas do editor, sinais do diagrama) vivem dentro de cada SVG. Quem ativa "reduzir movimento" no sistema vê a versão estática das animações CSS.
 - **Profissional × estudo**: tecnologias em uso têm badge escuro; as em estudo têm rótulo âmbar `estudo` e cards com borda tracejada.
 - **Dados reais**: métricas, linguagens e calendário vêm da API. As linguagens são medidas por volume de código nos seus repositórios, e por isso Ruby e Vue aparecem. O rótulo do gráfico diz o método.

@@ -317,39 +317,48 @@ export function about(p, mobile = false) {
   return doc(W, H, title, body, { defs });
 }
 
-// ──────────────────────── cartões de entregas ────────────────────────
-export function deliveryCards(list) {
+// ──────────────────────── cartões de foco ────────────────────────
+const FOCUS_ICONS = [
+  // front-end: janela com </>
+  '<rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 8.5h20M9.5 11.5 7 14l2.5 2.5M14.5 11.5 17 14l-2.5 2.5"/>',
+  // back-end: fila de mensagens
+  '<rect x="3" y="3" width="18" height="5" rx="1.5"/><rect x="3" y="9.5" width="18" height="5" rx="1.5"/><rect x="3" y="16" width="18" height="5" rx="1.5"/><path d="M6.5 5.5h.01M6.5 12h.01M6.5 18.5h.01" stroke-width="2.6"/>',
+  // IA: agente ligado a fontes de contexto
+  '<circle cx="12" cy="12.5" r="3.2"/><circle cx="4.5" cy="5" r="2"/><circle cx="19.5" cy="5" r="2"/><circle cx="12" cy="21" r="1.8"/><path d="M6 6.5 9.6 10.2M18 6.5l-3.6 3.7M12 15.7v3.5"/>',
+];
+export function focusCards(list) {
   const W = 264;
   const pad = 22;
   const tw = W - 2 * pad;
-  const prep = list.map((d) => {
-    const m = d.titulo.match(/^([\d.,]+)\s+(.+)$/);
-    const head = wrap(m ? m[2] : d.titulo, tw, (q) => sansW(q, 16, 600));
-    const desc = wrap(d.texto, tw, (q) => sansW(q, 13));
-    return { d, m, head, desc };
-  });
-  const hOf = ({ head, desc }) => pad + 26 + 50 + 22 + (head.length - 1) * 21 + 26 + (desc.length - 1) * 20 + pad;
+  const prep = list.map((f) => ({
+    f,
+    head: wrap(f.titulo, tw, (q) => sansW(q, 18, 700)),
+    desc: wrap(f.texto, tw, (q) => sansW(q, 13.5)),
+  }));
+  const hOf = ({ head, desc }) => pad + 40 + 30 + 28 + (head.length - 1) * 23 + 26 + (desc.length - 1) * 21 + pad;
   const H = Math.max(...prep.map(hOf));
-  return prep.map(({ d, m, head, desc }, i) => {
-    const acc = [C.violet, C.blue, C.cyan][i % 3];
-    const nxt = [C.blue, C.cyan, C.mint][i % 3];
-    const defs = lg('num', [[0, acc], [1, nxt]]) + lg('top', [[0, acc], [1, acc, 0]]) +
-      `<clipPath id="cc"><rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="16"/></clipPath>` + rg('gl', acc, 0.14, '0%', '0%', '90%');
-    let s = card(W, H) + rect(0.5, 0.5, W - 1, H - 1, { rx: 16, fill: 'url(#gl)' }) + `<rect width="${W}" height="3" fill="url(#top)" clip-path="url(#cc)"/>`;
-    let y = pad + 10;
-    s += tx(pad, y, '// copastur', { f: 'm', size: 11, fill: C.muted });
-    y += 16;
-    if (m) {
-      s += tx(pad - 2, y + 42, m[1], { size: 46, w: 800, fill: 'url(#num)', ls: -1.5 });
-    } else {
-      // ícone de migração: versão anterior → nova versão
-      s += `<g transform="translate(${pad} ${y + 8})">${rect(0, 4, 22, 28, { rx: 5, stroke: C.faint, sw: 1.5 })}<path d="M28 18h14m-5-5 5 5-5 5" stroke="${acc}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>${rect(48, 4, 22, 28, { rx: 5, fill: acc, fo: 0.16, stroke: acc, sw: 1.5 })}</g>`;
+  return prep.map(({ f, head, desc }, i) => {
+    const acc = f.estudo ? C.amber : [C.violet, C.cyan, C.blue][i % 3];
+    const defs = lg('top', [[0, acc], [1, acc, 0]]) + rg('gl', acc, f.estudo ? 0.08 : 0.14, '0%', '0%', '90%') +
+      `<clipPath id="cc"><rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="16"/></clipPath>`;
+    let s = f.estudo
+      ? card(W, H, { fill: '#0C101B', stroke: C.amber, so: 0.45, dash: '5 5' })
+      : card(W, H) + `<rect width="${W}" height="3" fill="url(#top)" clip-path="url(#cc)"/>`;
+    s += rect(0.5, 0.5, W - 1, H - 1, { rx: 16, fill: 'url(#gl)' });
+    s += rect(pad, pad, 40, 40, { rx: 11, fill: acc, fo: 0.1, stroke: acc, so: 0.35 });
+    s += `<g transform="translate(${pad + 8} ${pad + 8})" stroke="${acc}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">${FOCUS_ICONS[i % FOCUS_ICONS.length]}</g>`;
+    if (f.estudo) {
+      const label = 'em estudo';
+      s += pill(W - pad - (monoW(label, 10.5) + 30), pad + 9, label, C.amber, { size: 10.5, dot: true }).svg;
     }
-    y += 50 + 22;
-    s += lines(pad, y, head, 21, { size: 16, w: 600, fill: C.text });
-    y += (head.length - 1) * 21 + 26;
-    s += lines(pad, y, desc, 20, { size: 13, fill: C.soft });
-    return { file: slug(d.titulo), alt: `${d.titulo}. ${d.texto}`, svg: doc(W, H, `${d.titulo}. ${d.texto}`, s, { defs }) };
+    let y = pad + 40 + 30;
+    s += tx(pad, y, f.area, { f: 'm', size: 12, fill: acc });
+    y += 28;
+    s += lines(pad, y, head, 23, { size: 18, w: 700, fill: C.text });
+    y += (head.length - 1) * 23 + 26;
+    s += lines(pad, y, desc, 21, { size: 13.5, fill: C.soft });
+    const alt = `${f.area}: ${f.titulo}. ${f.texto}`;
+    return { file: slug(f.area), alt, svg: doc(W, H, alt, s, { defs }) };
   });
 }
 
