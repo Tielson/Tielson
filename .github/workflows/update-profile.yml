@@ -1,0 +1,50 @@
+name: Atualizar perfil
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # todo dia às 06:17 (horário de Brasília)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/profile.json"
+      - "scripts/**"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Buscar estatísticas e gerar SVGs e README
+        env:
+          # PROFILE_STATS_TOKEN (opcional) inclui repositórios e contribuições privadas.
+          # Sem ele, o GITHUB_TOKEN da Action enxerga só dados públicos.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+        run: node scripts/build.mjs --stats
+
+      - name: Publicar alterações
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets data
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          git commit -m "chore(perfil): atualiza estatísticas e SVGs"
+          git push

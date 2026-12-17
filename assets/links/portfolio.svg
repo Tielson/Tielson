@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="40" viewBox="0 0 112 40" fill="none" role="img" aria-label="Portfólio">
+<title>Portfólio</title>
+<defs></defs>
+<style>.s{font-family:'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,Inter,'Helvetica Neue',Arial,sans-serif}.m{font-family:'JetBrains Mono','Cascadia Code','SF Mono',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}.blink{animation:blink 1.1s infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="111" height="39" rx="12" fill="#0B111F" stroke="#27324F" stroke-width="1"/><g transform="translate(16 12)"><g stroke="#22D3EE" stroke-width="1.4" fill="none"><circle cx="8" cy="8" r="7"/><ellipse cx="8" cy="8" rx="3" ry="7"/><path d="M1 8h14"/></g></g><text x="42" y="25" class="s" font-size="13" fill="#E8EEF9" font-weight="600">Portfólio</text>
+</svg>

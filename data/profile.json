@@ -1,0 +1,212 @@
+{
+  "nome": "Filipe Tielson",
+  "usuario": "Tielson",
+  "local": "Feira de Santana, BA · Brasil",
+  "titulo": "Software Engineer | Full Stack • Backend • IA aplicada",
+  "bio": "Desenvolvo software para viagens corporativas e crio produtos próprios com React, TypeScript e Node.js. Estudo agentes de IA e .NET.",
+  "frases": [
+    "Na Copastur, trabalho com reservas, emissão e pagamentos.",
+    "No DominusHub, conecto conversas do WhatsApp ao CRM.",
+    "No projeto Cérebro, quero ensinar uma IA a explicar regras de negócio."
+  ],
+  "links": {
+    "LinkedIn": "https://www.linkedin.com/in/filipe-tielson-developer/",
+    "Portfólio": "https://tielson.netlify.app/",
+    "GitHub": "https://github.com/Tielson",
+    "E-mail": "mailto:tielson_dev@outlook.com"
+  },
+  "codigo": "const filipe = {\n  local: \"Feira de Santana, BA\",\n  trabalho: \"Front-end na Copastur\",\n  projeto: \"DominusHub\",\n  stack: [\"React\", \"TypeScript\", \"NestJS\"],\n  estudos: [\"C#\", \".NET\", \"Agentes de IA\"]\n} as const;",
+  "sobre": [
+    "Gosto de começar por uma pergunta simples. O que precisa acontecer para que alguém consiga concluir uma tarefa? Em uma viagem corporativa, por exemplo, uma alteração na reserva pode mudar o que aparece na tela, os valores calculados e as ações disponíveis.",
+    "Na Copastur, transformo essas regras em interfaces com React e TypeScript e escrevo testes para conferir como elas se comportam. Nos meus projetos, também desenho APIs, modelo dados e cuido da infraestrutura."
+  ],
+  "trajetoria": {
+    "Copastur": "Desenvolvedor Front-end · jun/2025 – atual",
+    "Plugoo": "Desenvolvedor Front-end Júnior · ago/2023 – fev/2025",
+    "Formação": "Ciência da Computação · UNIFACS",
+    "Fora do código": "Jiu-jítsu, CrossFit e musculação"
+  },
+  "destaques": [
+    {
+      "titulo": "1.507 cenários automatizados",
+      "texto": "Criei testes para reservas, vouchers e processos de gestão hoteleira. A suíte roda no pipeline e verifica situações como uma alteração de data ou uma tentativa de salvar duas vezes."
+    },
+    {
+      "titulo": "137 testes em quatro telas",
+      "texto": "No portal de rastreamento, simulei respostas da API para testar filtros, paginação e falhas de consulta. A suíte atingiu cerca de 99% de cobertura de linhas."
+    },
+    {
+      "titulo": "Migração de fluxos de emissão",
+      "texto": "Migrei para a nova versão da plataforma etapas que permitem ao consultor localizar uma oportunidade de economia, assumir o atendimento e acompanhar o histórico da solicitação."
+    }
+  ],
+  "projetos": [
+    {
+      "nome": "DominusHub",
+      "tipo": "SaaS · CRM e atendimento",
+      "descricao": "Desenvolvo um CRM que reúne conversas do WhatsApp para equipes de atendimento. Uso filas para processar mensagens e eventos do servidor para atualizar a interface em tempo real.",
+      "tags": [
+        "React",
+        "NestJS",
+        "Prisma",
+        "BullMQ",
+        "Redis",
+        "SSE"
+      ],
+      "url": "https://dominus-hub.com.br/"
+    },
+    {
+      "nome": "Jessica Brand",
+      "tipo": "Freelance · Moda",
+      "descricao": "Criei um catálogo de moda feminina para celular e desktop. Organizei fotos e descrições por peça para que a coleção possa ser atualizada sem refazer as páginas.",
+      "tags": [
+        "Catálogo digital",
+        "JSON",
+        "WebP",
+        "Vercel"
+      ],
+      "url": "https://jessica-boutique.vercel.app/"
+    }
+  ],
+  "em_construcao": [
+    {
+      "nome": "Lume",
+      "tipo": "Em desenvolvimento · Finanças pessoais",
+      "descricao": "Desenvolvo um aplicativo de finanças pessoais que pode ser instalado pelo navegador e enviar lembretes por notificações.",
+      "tags": [
+        "PWA",
+        "Web Push",
+        "Coolify"
+      ],
+      "url": null
+    },
+    {
+      "nome": "Cérebro",
+      "tipo": "Em planejamento · IA aplicada",
+      "descricao": "Quero responder a perguntas como “Por que esta solicitação ainda não pode ser emitida?”. A ideia é comparar a documentação do código com as regras do produto e o histórico de tarefas, indicar as fontes e explicar a próxima etapa.",
+      "tags": [
+        "Busca semântica",
+        "RAG",
+        "Azure DevOps"
+      ],
+      "url": null
+    },
+    {
+      "nome": "Livros personalizados",
+      "tipo": "Conceito · Narrativa e ilustração",
+      "descricao": "O leitor escolhe o personagem, o tema e um de seis estilos visuais. O desafio é manter o personagem reconhecível e a história coerente entre ilustrações de página inteira.",
+      "tags": [
+        "IA generativa",
+        "Design de produto"
+      ],
+      "url": null
+    }
+  ],
+  "stack": {
+    "Linguagens": [
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "PHP"
+    ],
+    "Front-end": [
+      "React",
+      "Next.js",
+      "Vite",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "TanStack Query",
+      "React Hook Form",
+      "Zod"
+    ],
+    "Back-end e integrações": [
+      "Node.js",
+      "NestJS",
+      "Express",
+      "Laravel",
+      "BullMQ",
+      "SSE",
+      "Stripe",
+      "Evolution API"
+    ],
+    "Dados": [
+      "PostgreSQL",
+      "MongoDB",
+      "Redis",
+      "Prisma",
+      "Knex.js",
+      "Supabase"
+    ],
+    "Testes": [
+      "Jest",
+      "React Testing Library",
+      "Playwright"
+    ],
+    "Infraestrutura e entrega": [
+      "Git",
+      "Docker",
+      "Linux",
+      "Azure DevOps",
+      "CI/CD",
+      "Coolify",
+      "Vercel"
+    ]
+  },
+  "estudos": {
+    "C# e .NET": "Estou aprofundando meus conhecimentos de back-end com foco na construção de APIs e na organização de regras de negócio.",
+    "MCP (Model Context Protocol)": "Estudo como conectar assistentes de IA a ferramentas e fontes de dados, como um sistema de tarefas.",
+    "LangChain e LangGraph": "Exploro como organizar agentes que consultam documentos, mantêm o contexto e pedem informações quando faltam dados.",
+    "RAG e embeddings": "Quero que as respostas do Cérebro mostrem de onde veio cada regra e apontem divergências entre as fontes."
+  },
+  "atividade": {
+    "origem": "Captura do perfil @Tielson",
+    "data_referencia": "2026-12-17",
+    "contribuicoes_desde_2022_02_03": 1823,
+    "maior_sequencia_dias": 13,
+    "commits": 419,
+    "pull_requests": 11,
+    "issues": 6,
+    "linguagens_por_commit": [
+      "TypeScript",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "PHP"
+    ]
+  },
+  "contato": "Se você trabalha com SaaS, automação de atendimento ou IA aplicada a produtos, vamos conversar. Tenho interesse especial em como equipes mantêm regras de negócio atualizadas entre código e documentação.",
+  "secoes": [
+    [
+      "Sobre",
+      "whoami"
+    ],
+    [
+      "Entregas na Copastur",
+      "cat entregas.log"
+    ],
+    [
+      "Projetos em destaque",
+      "ls projetos/"
+    ],
+    [
+      "Em construção",
+      "git checkout laboratorio"
+    ],
+    [
+      "Tecnologias",
+      "cat stack.json"
+    ],
+    [
+      "Estudos atuais",
+      "cat estudos.md"
+    ],
+    [
+      "Atividade no GitHub",
+      "git log --stat"
+    ],
+    [
+      "Contato",
+      "cat contato.txt"
+    ]
+  ]
+}
